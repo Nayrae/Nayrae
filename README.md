@@ -37,14 +37,7 @@
 
 <h2 align="center">Notes and write-ups</h2>
 
-<p align="center">
+<h2 align="center">
   My write-ups live on my <a href="https://nayrae.me">website</a>.
-</p>
+</h2>
 
-<h2 align="center">GitHub</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nayrae&show_icons=true&theme=dark" alt="Stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nayrae&layout=compact&theme=dark" alt="Top languages" />
-</p>
