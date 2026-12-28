@@ -35,9 +35,8 @@
 | [CVE-2026-109618](https://github.com/Nayrae/CVE-2026-109618) | Working PoC for the PHP2Shell exploit |
 | [RPG-AI-Transcriber](https://github.com/Nayrae/RPG-AI-Transcriber) | Local-AI (Whisper + Ollama) RPG session transcriber |
 
-<h2 align="center">Notes and write-ups</h2>
 
 <h2 align="center">
-  My write-ups live on my <a href="https://nayrae.me">website</a>.
+  My write-ups and notes are live on my <a href="https://nayrae.me">website</a>.
 </h2>
 
